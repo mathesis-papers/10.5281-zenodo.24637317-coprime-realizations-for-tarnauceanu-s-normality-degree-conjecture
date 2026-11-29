@@ -1,0 +1,237 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Coprime realizations for Tarnauceanu's normality-degree conjecture: extending Ahearn, Huber and Sherman},
+pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite groups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\tarn}{T\u{a}rn\u{a}uceanu}
+\newcommand{\ndeg}{\operatorname{ndeg}}
+\title{Coprime realizations for \tarn's normality-degree conjecture: extending Ahearn, Huber and Sherman}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\[-1pt]
+\small ChronoAI Pte Ltd, Singapore}
+\date{28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ahearn, Huber and Sherman \cite[\S3, p.~1016]{ahs} proved that every rational
+in $(0,1]$ is a normality degree, the assertion later posed as \tarn's
+Conjecture~4.1 in \emph{Normality degrees of finite groups}
+\cite[\S4, p.~125]{journal}. We give a single split metacyclic witness below
+one whose complement has order a power of any prescribed prime. Each value
+has infinitely many witnesses of pairwise coprime orders.
+\end{abstract}
+
+\section{Introduction}
+For a finite group $G$, write $L(G)$ for its set of subgroups and $N(G)$ for
+its set of normal subgroups, including the trivial subgroup and $G$ in both.
+The \emph{normality degree} is $\ndeg(G)=|N(G)|/|L(G)|$. Sherman, Tucker and Walker
+\cite{stw} and later \tarn\ showed that
+every real number in $[0,1]$ is a limit of normality degrees
+\cite[Corollary~4.4]{journal}. Conjecture~4.1, numbered Conjecture~4.4 in
+the preprint \cite[p.~16]{preprint}, asks for exact realization by a single
+finite group. Ahearn and Huber announced exact attainment in 1994
+\cite{ah}. The journal proof \cite[\S3]{ahs} uses a direct product of groups
+of coprime orders. Here a single prime-by-prime-power group suffices: we
+vary the order of the action as well as the order of the complement. The counts specialize the
+cyclic-Sylow formulas in \cite[Eq.~(3.13)]{journal} and the normal-subgroup
+formula in \cite[Corollary~3]{zm}.
+
+\section{The construction and its subgroup counts}\label{sec:counts}
+
+Let $p$ and $\ell$ be distinct primes, $1\le t\le B$ integers, and
+$r\in\mathbb F_p^\times$ an element of order $\ell^t$. Let $C=\langle b\rangle$
+be cyclic of order $\ell^B$. Define $G=\mathbb F_p\rtimes C$, with $\mathbb F_p$ written additively
+and $b$ acting by multiplication by $r$. Thus the elements are the pairs
+$(s,b^i)$, with multiplication
+\[
+ (s,b^i)(z,b^k)=(s+r^i z,b^{i+k}).
+\]
+Here $i,k$ are taken modulo $\ell^B$; the action is well defined because
+$r^{\ell^B}=1$. Write $A=\mathbb F_p\times\{1\}$ for the kernel of the
+projection $\pi\colon G\to C$.
+
+\begin{proposition}\label{prop:counts}
+For this group,
+\[
+  |N(G)|=2B-t+2,\qquad |L(G)|=2B-t+2+pt.
+\]
+\end{proposition}
+
+\begin{proof}
+For each $0\le j\le B$, let $J_j=\langle b^{\ell^{B-j}}\rangle$ be the unique
+subgroup of $C$ of order $\ell^j$. A subgroup with image $J_j$ that contains
+$A$ must be $\pi^{-1}(J_j)$: it contains the whole fiber of every element
+of its image. This subgroup is normal because $C$ is abelian.
+
+Since $|A|=p$, the other possibility is trivial intersection with $A$.
+The projection is then an isomorphism onto $J_j$. Such a subgroup is
+determined by the unique lift $(s,b^{\ell^{B-j}})$ of the displayed generator
+of $J_j$. Put $\lambda_j=r^{\ell^{B-j}}$. A lift generates a subgroup mapping
+isomorphically onto $J_j$ exactly when its $\ell^j$-th power is the identity:
+its order is then $\ell^j$, since its image already has that order. Its
+$\ell^j$-th power has first coordinate
+\[
+  s(1+\lambda_j+\cdots+\lambda_j^{\ell^j-1})
+\]
+and second coordinate $1$.
+
+If $j\le B-t$, then $\lambda_j=1$ and this coordinate is $\ell^j s$.
+Only $s=0$ works since $p\ne\ell$. The resulting subgroup lies in
+$\{0\}\times C$ and centralizes $A$ because its action is trivial; it also
+centralizes $\{0\}\times C$, so it is central in $G$. If $j>B-t$, then
+$\lambda_j\ne1$ and $\lambda_j^{\ell^j}=1$. The geometric sum vanishes, so all
+$p$ lifts work. Conjugating by $(a,1)$ adds $(1-\lambda_j)a$ to the first
+coordinate of the lift, leaving its image unchanged. The $p$ lifts give
+distinct subgroups because each subgroup has a unique lift of the generator.
+Conjugation by $A$ therefore acts transitively on these $p$ subgroups, none
+of which is normal.
+
+There are $B+1$ normal inverse images and $B-t+1$ central subgroups with
+trivial intersection with $A$. The $t$ remaining levels contribute $p$
+nonnormal subgroups apiece. These are all subgroups by the two possibilities
+for the intersection with $A$.
+\end{proof}
+
+\section{Exact rational realization}
+
+\begin{theorem}\label{thm:main}
+For every rational $x$ with $0<x\le1$, there is a finite group $G$ with
+$\ndeg(G)=x$. If $x<1$, then for every prime $\ell$ and every finite set of
+primes $S$, one can take $G=C_p\rtimes C_{\ell^B}$ with $p\notin S\cup\{\ell\}$.
+\end{theorem}
+
+\begin{proof}
+The cyclic group of order two realizes $x=1$. For $0<x<1$ write $x=u/v$
+with integers $0<u<v$, and set $d=v-u$ and $t=2d$. Put $m=\ell\prod_{q\in S}q$
+and $z=m^{\ell^{t-1}}$. Take any prime $p$ dividing $1+z+\cdots+z^{\ell-1}$.
+The sum is $1$ modulo each prime dividing $m$, so $p\notin S\cup\{\ell\}$.
+Modulo $p$, multiplying the sum by $z-1$ gives $z^\ell-1=0$. If $z=1$
+modulo $p$, the sum would be $\ell\ne0$ modulo $p$. Thus $r=m\bmod p$ has
+order exactly $\ell^t$. In particular, $p\ge\ell^{2d}+1$.
+Set $B=pu+d-1$. Since $u\ge1$ and $\ell^{2d}\ge2d$, we have $B\ge t$.
+The construction of Section~\ref{sec:counts} applies
+and Proposition~\ref{prop:counts} gives
+\[
+ |N(G)|=2pu,\qquad |L(G)|=2pu+2pd=2pv.
+\]
+Their ratio is $u/v$.
+\end{proof}
+
+\begin{corollary}\label{cor:many}
+Each rational in $(0,1]$ is the normality degree of infinitely many finite
+groups of pairwise coprime orders, all of order greater than one. Below one,
+the groups can instead be chosen to share any prescribed prime $\ell$ as
+the complement prime and have distinct kernel primes.
+\end{corollary}
+
+\begin{proof}
+For degree one take cyclic groups of distinct prime orders. Below one, let
+$S$ be the primes dividing the orders already used, take $\ell\notin S$,
+and apply Theorem~\ref{thm:main}. To keep $\ell$ fixed instead, put the
+previous kernel primes in $S$ at each step.
+\end{proof}
+
+\section{Consequences for the source questions}
+
+\begin{corollary}\label{cor:source}
+For every integer $u\ge1$ there is a split group of degree $u/(u+1)$.
+For every prime $\ell$ there is a sequence of split groups with this
+complement prime and normality degrees tending to zero.
+\end{corollary}
+\begin{proof}
+For the first claim use $p=5$, $\ell=2$, $t=2$, $r=2$ and $B=5u$.
+For the second use $B=t$ and select $p$ for each $t$ as in the proof of
+Theorem~\ref{thm:main}, with $m=\ell$. The degree is
+$(t+2)/(t+2+pt)\le 3/(\ell^t+1)$, since $p\ge\ell^t+1$.
+\end{proof}
+
+The first claim is Corollary~4.5 in the journal (Conjecture~4.3 in the preprint).
+The second answers journal Problem~5.5 affirmatively for these families.
+Also, exact realization and the density of the positive rationals give the
+limit statement already proved in journal Corollary~4.4. Exact attainment of
+a ratio does not require attaining its reduced numerator and denominator:
+conjugation partitions the nonnormal subgroups into orbits of size at least
+two, so the two subgroup counts cannot differ by one.
+
+\begin{corollary}\label{cor:quotients}
+For $G$ in Section~\ref{sec:counts}, every subgroup $H\le G$ has
+$\ndeg(H)\ge\ndeg(G)$. If $B>t$, there are proper nontrivial quotients with
+degree above and below $\ndeg(G)$.
+\end{corollary}
+\begin{proof}
+A subgroup not containing $A$ is cyclic, as is a subgroup containing $A$
+whose projection acts trivially (it is a direct product of cyclic groups
+of coprime order). The remaining subgroups have complement order $\ell^j$
+and action order $\ell^{j-(B-t)}$. Put $k=B-t$ and $s=j-k$. By
+Proposition~\ref{prop:counts} the degree is
+$(2k+s+2)/(2k+s+2+ps)$, decreasing with $s$, and $s\le t$.
+The quotient by $A$ has degree one. When $B>t$, quotienting by the central
+subgroup of order $\ell$ replaces $B$ by $B-1$ without changing $t$, so
+decreases the degree by Proposition~\ref{prop:counts}. For example,
+$C_3\rtimes C_4$ with inversion action has degree $5/8$, and the two
+quotients have degrees $1$ and $1/2$.
+\end{proof}
+
+This comparison addresses journal Problem~5.1 within the split family.
+Proposition~\ref{prop:counts} gives the formula for this family (Problem~5.2),
+and Corollary~\ref{cor:many} exhibits the size and diversity of the rational
+fibers (Problem~5.4). It does not classify all groups in a fiber (Problem~5.3).
+
+\subsection*{Formal verification}
+In Lean, \href{https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean\#L519}{\texttt{TarnauceanuRationalRealization.result}}
+proves exact realization with no restriction on the witness. Its auxiliary
+theorem \href{https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean\#L456}{\texttt{split\_counts}}
+gives both counts of Proposition~\ref{prop:counts} for $\ell=2$. The
+arbitrary-prime counts, prescribed complement and avoidance of kernel primes,
+and the corollaries are established by the written proofs. The companion
+enumeration checks the counts in twelve specified finite groups.
+
+\begin{thebibliography}{9}
+\bibitem{stw}
+G. J. Sherman, T. J. Tucker and M. E. Walker,
+\emph{How Hamiltonian can a finite group be?}, Arch. Math. \textbf{57}
+(1991), 1--5. \href{https://doi.org/10.1007/BF01200030}{doi:10.1007/BF01200030}.
+\bibitem{ah}
+S. Ahearn and M. Huber, \emph{Finite groups can be arbitrarily Hamiltonian},
+Rose-Hulman Mathematical Sciences Technical Reports (1994),
+\href{https://scholar.rose-hulman.edu/math_mstr/121/}{item 121}.
+\bibitem{ahs}
+S. T. Ahearn, M. L. Huber and G. J. Sherman,
+\emph{Finite groups can be arbitrarily Hamiltonian}, Comm. Algebra
+\textbf{27} (1999), no.~3, 1013--1016.
+\href{https://doi.org/10.1080/00927879908826477}{doi:10.1080/00927879908826477}.
+\bibitem{journal}
+M. \tarn, \emph{Normality degrees of finite groups}, Carpathian J. Math.
+\textbf{33} (2017), no.~1, 115--126.
+\href{https://doi.org/10.37193/CJM.2017.01.12}{doi:10.37193/CJM.2017.01.12}.
+\bibitem{preprint}
+M. \tarn, \emph{Normality degrees of finite groups},
+\href{https://arxiv.org/abs/1312.1427v1}{arXiv:1312.1427v1} (2013).
+\bibitem{zm}
+M. \tarn, \emph{The normal subgroup structure of ZM-groups},
+\href{https://doi.org/10.1007/s10231-012-0316-4}{doi:10.1007/s10231-012-0316-4};
+\href{https://arxiv.org/abs/1502.04776v1}{arXiv:1502.04776v1} (2015).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

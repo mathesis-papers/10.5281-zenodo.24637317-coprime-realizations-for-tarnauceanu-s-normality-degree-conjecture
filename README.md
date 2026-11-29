@@ -1,9 +1,28 @@
-# Mathesis paper template
+# Coprime realizations for Tărnăuceanu's normality-degree conjecture: extending Ahearn, Huber and Sherman
 
-One repository for one exact Mathesis paper version. This template has no selected paper and no example books.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+Ahearn, Huber and Sherman (1999, §3, p. 1016) proved that every rational in (0,1] is a normality degree, the assertion later posed as Tărnăuceanu's Conjecture 4.1 in Normality degrees of finite groups (2017, §4, p. 125). We give a single split metacyclic witness below one whose complement has order a power of any prescribed prime. Each value has infinitely many witnesses of pairwise coprime orders.
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [tarnauceanu-2017-normality-degree-rational-attainment](https://mathesis-omega-research.apps.chrono-ai.fun/papers/tarnauceanu-2017-normality-degree-rational-attainment?version=2)
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `paper.py fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+## How to cite
+
+Haobo Ma, Wenlin Zhang (2026). Coprime realizations for Tărnăuceanu's normality-degree conjecture: extending Ahearn, Huber and Sherman. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/tarnauceanu-2017-normality-degree-rational-attainment?version=2
+
+## Statement progress
+
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Proposition (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean#L519) | No public receipt |
+| Theorem (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean#L519) | No public receipt |
+| Corollary (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean#L519) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean#L519) | No public receipt |
+| Corollary (s5) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/FiniteGroups/NormalityDegree/TarnauceanuRationalRealization.lean#L519) | No public receipt |
+
+## Contributions
+
+Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Coprime realizations for Tărnăuceanu's normality-degree conjecture: extending Ahearn, Huber and Sherman"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-11-29"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/tarnauceanu-2017-normality-degree-rational-attainment?version=2"
+license: "CC-BY-4.0"
